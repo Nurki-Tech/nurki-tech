@@ -89,8 +89,8 @@ A web-based application where users can explore books, submit reviews, and inter
 
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nurki-barigii&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurki-barigii&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nurki-Tech&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurki-Tech&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
