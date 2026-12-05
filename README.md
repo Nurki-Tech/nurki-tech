@@ -65,7 +65,7 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### 1. Network Security Asset Discovery Tool
 
@@ -91,12 +91,14 @@ A web-based application where users can explore books, submit reviews, and inter
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nurki-Tech&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurki-Tech&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub Statistics" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top Languages" />
 </p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Nurki-Tech&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
@@ -104,7 +106,7 @@ A web-based application where users can explore books, submit reviews, and inter
 
 ---
 
-##  Current Learning Focus
+ Current Learning Focus
 
 - Cloud infrastructure and cloud fundamentals.
 - Linux administration and server management.
@@ -114,7 +116,7 @@ A web-based application where users can explore books, submit reviews, and inter
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 <p align="left">
   <a href="mailto:nurkiali97@gmail.com">
