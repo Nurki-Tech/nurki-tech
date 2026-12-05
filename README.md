@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi , I'm Noor Ali</h1>
+<h1 align="center">Hi, I'm Noor Ali </h1>
 
 <h3 align="center">Cloud Infrastructure | Networking | Network Security</h3>
 
@@ -29,6 +29,7 @@
 ## 🛠️ Technical Skills & Tools
 
 ### Networking & Infrastructure
+
 <p>
   <img src="https://img.shields.io/badge/Networking-1572B6?style=for-the-badge&logo=cisco&logoColor=white" />
   <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge" />
@@ -36,6 +37,7 @@
 </p>
 
 ### Operating Systems & Security
+
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
@@ -44,6 +46,7 @@
 </p>
 
 ### Programming & Development
+
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
@@ -54,6 +57,7 @@
 </p>
 
 ### Cloud Technologies
+
 <p>
   <img src="https://img.shields.io/badge/Cloud_Computing-232F3E?style=for-the-badge&logo=icloud&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS_Learning-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
@@ -61,12 +65,13 @@
 
 ---
 
-##  Featured Projects
+## 🚀 Featured Projects
 
 ### 1. Network Security Asset Discovery Tool
 
 A Python-based project for discovering network assets and generating scan reports.
 
+**Technologies:**
 - Python
 - Network discovery
 - JSON reporting
@@ -77,6 +82,7 @@ A Python-based project for discovering network assets and generating scan report
 
 A web-based application where users can explore books, submit reviews, and interact with a book chatbot.
 
+**Technologies:**
 - PHP
 - MySQL
 - HTML, CSS and JavaScript
@@ -86,6 +92,7 @@ A web-based application where users can explore books, submit reviews, and inter
 ---
 
 ## 📊 GitHub Statistics
+
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nurki-Tech&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurki-Tech&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
@@ -95,13 +102,9 @@ A web-based application where users can explore books, submit reviews, and inter
   <img src="https://streak-stats.demolab.com?user=Nurki-Tech&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
+---
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nurki-Tech&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
-
-
- Current Learning Focus
+## 📚 Current Learning Focus
 
 - Cloud infrastructure and cloud fundamentals.
 - Linux administration and server management.
@@ -111,9 +114,7 @@ A web-based application where users can explore books, submit reviews, and inter
 
 ---
 
-
-
-##  Connect With Me
+## 📫 Connect With Me
 
 <p align="left">
   <a href="mailto:nurkiali97@gmail.com">
