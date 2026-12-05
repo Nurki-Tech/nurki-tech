@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm Noor Ali 👋</h1>
+<h1 align="center">Hi, I'm Noor Ali </h1>
 
 <h3 align="center">Cloud Infrastructure | Networking | Network Security</h3>
 
@@ -104,7 +104,7 @@ A web-based application where users can explore books, submit reviews, and inter
 
 ---
 
-## 📚 Current Learning Focus
+##  Current Learning Focus
 
 - Cloud infrastructure and cloud fundamentals.
 - Linux administration and server management.
