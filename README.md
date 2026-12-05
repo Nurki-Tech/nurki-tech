@@ -119,7 +119,7 @@ A web-based application where users can explore books, submit reviews, and inter
   <a href="mailto:nurkiali97@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/Nurki-barigii">
+  <a href="https://github.com/Nurki-Tech">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
