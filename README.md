@@ -1,26 +1,26 @@
 
 <h1 align="center">Hi, I'm Noor Ali</h1>
 
-<h3 align="center">Cloud Infrastructure | Networking | Network Security</h3>
+<h3 align="center">Linux Administrator| Network Administrator| Window server </h3>
 
 <p align="center">
-  Exploring modern infrastructure, connecting systems, and building secure network environments.
+  Exploring Linux systems, managing servers, and building reliable network infrastructure.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Cloud+Infrastructure+Enthusiast;Networking+%26+Network+Security;Exploring+Linux+%26+Cloud+Technologies;Building+Practical+IT+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Linux+System+Administrator;Network+Administrator;Server+Management;Exploring+Cloud+Infrastructure;Building+Practical+IT+Projects" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- ☁️ Exploring cloud infrastructure and modern cloud technologies.
-- 🌐 Building skills in computer networking and network security.
-- 🐧 Learning Linux system administration and server management.
-- 🔐 Interested in infrastructure security and network monitoring.
-- 🛠️ Developing hands-on projects and documenting my technical journey.
-- 🚀 Passionate about technology, problem-solving, and continuous learning.
+- 🐧 Exploring Linux system administration and server management.
+- 🌐 Building skills in computer networking and infrastructure.
+- 🖥️ Learning Windows Server administration and system configuration.
+- ☁️ Exploring cloud infrastructure and cloud computing technologies.
+- 🔧 Practising server deployment, monitoring, and troubleshooting.
+- 🚀 Developing hands-on projects and documenting my technical journey.
 
 **My approach:** Learn → Build → Test → Document → Improve.
 
@@ -28,21 +28,32 @@
 
 ## 🛠️ Technical Skills & Tools
 
-### 🌐 Networking & Infrastructure
+### 🌐 Network Administrator
 
 <p>
   <img src="https://img.shields.io/badge/Networking-1572B6?style=for-the-badge&logo=cisco&logoColor=white" />
   <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/DHCP-D14836?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DNS-0078D4?style=for-the-badge" />
 </p>
 
-### 🖥️ Operating Systems & Security
+### 🐧 Linux & Operating Systems
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SSH-222222?style=for-the-badge" />
+</p>
+
+### 🖥️ Server Management
+
+<p>
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
 </p>
 
 ### 💻 Programming & Development
@@ -85,9 +96,7 @@ A web-based application where users can explore books, submit reviews, and inter
 **Technologies:**
 - PHP
 - MySQL
-- HTML
-- CSS
-- JavaScript
+- HTML, CSS and JavaScript
 
 🔗 [View Project](https://github.com/Nurki-Tech/book-review-system)
 
@@ -96,7 +105,7 @@ A web-based application where users can explore books, submit reviews, and inter
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nurki-Tech&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nurki-Tech&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurki-Tech&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>
 
@@ -108,24 +117,23 @@ A web-based application where users can explore books, submit reviews, and inter
 
 ## 🎯 Current Learning Focus
 
-- Cloud infrastructure and cloud fundamentals.
-- Linux administration and server management.
-- Networking, routing and switching.
-- Network security and monitoring.
-- Infrastructure automation.
-- AWS cloud services and deployment.
+- Linux system administration and Ubuntu Server.
+- Network administration, routing and switching.
+- Windows Server and Active Directory.
+- Server deployment and management.
+- Cloud infrastructure and AWS.
+- Infrastructure automation and Bash scripting.
 
 ---
 
-##  Connect With Me
+## Connect With Me
 
-<p align="center">
+<p align="left">
   <a href="mailto:nurkiali97@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-
   <a href="https://github.com/Nurki-Tech">
-    <img src="https://img.shields.io/badge/GitHub-Nurki--Tech-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
