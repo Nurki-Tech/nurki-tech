@@ -104,9 +104,6 @@ A web-based application where users can explore books, submit reviews, and inter
 
 ## 📊 GitHub Statistics
 
-
-## 📊 GitHub Statistics
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Nurki-Tech&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" height="180"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurki-Tech&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="180"/>
