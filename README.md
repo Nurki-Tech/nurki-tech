@@ -116,13 +116,8 @@ A web-based application where users can explore books, submit reviews, and inter
 </p>
 
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nurki-Tech&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
 
----
-
-## 🎯 Current Learning Focus
+##  Current Learning Focus
 
 - Linux system administration and Ubuntu Server.
 - Network administration, routing and switching.
