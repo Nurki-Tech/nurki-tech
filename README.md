@@ -87,7 +87,7 @@ A Python-based project for discovering network assets and generating scan report
 - Network discovery
 - JSON reporting
 
-🔗 [View Project](https://github.com/Nurki-barigii/network-security-asset-discovery-tool)
+🔗 [View Project](https://github.com/Nurki-Tech/network-security-asset-discovery-tool)
 
 ### 2. Book Review System
 
@@ -98,19 +98,19 @@ A web-based application where users can explore books, submit reviews, and inter
 - MySQL
 - HTML, CSS and JavaScript
 
-🔗 [View Project](https://github.com/Nurki-barigii/book-review-system)
+🔗 [View Project](https://github.com/Nurki-Tech/book-review-system)
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nurki-barigii&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurki-barigii&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nurki-Tech&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nurki-Tech&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nurki-barigii&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Nurki-Tech&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -132,7 +132,7 @@ A web-based application where users can explore books, submit reviews, and inter
   <a href="mailto:nurkiali97@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/Nurki-barigii">
+  <a href="https://github.com/Nurki-Tech">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
